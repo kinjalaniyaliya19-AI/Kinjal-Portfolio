@@ -90,7 +90,7 @@ function App() {
               <a href="#projects" className="primary-btn">
                 Explore My Work <ArrowUpRight size={18} />
               </a>
-              <a href="/Kinjal-Resume.pdf" className="secondary-btn" download>
+              <a href="/Kinjal_Resume.pdf" className="secondary-btn" download>
                 Download Resume <Download size={17} />
               </a>
             </div>
